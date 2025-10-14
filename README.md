@@ -1,6 +1,8 @@
 # PBA
 Tugas 1 PBA semester gasal 2025 / 5026221158
 
+
+This is a sentiment analysis notebook pipeline using google play reviews in the pelni app (https://play.google.com/store/apps/details?id=id.co.pelni.superapp&hl=id) 
 Run the notebook according to the order in the file name (1-5) , or run each notebooks independently using the required datasets file 
 
 | No. | Notebook File           | Required Dataset          | Description                                                 |
